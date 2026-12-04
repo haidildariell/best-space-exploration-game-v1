@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #04060f; height: 100%; overflow: hidden; }
+body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #dfe8ff; }
+#wrap { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+#game { display: block; width: 1280px; height: 800px; background: #04060f; }
+#hud { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; gap: 8px; pointer-events: none; }
+.chip { background: rgba(8, 16, 38, 0.82); border: 1px solid #2c4a7a; border-radius: 8px;
+  padding: 6px 10px; font-size: 13px; letter-spacing: 1px; color: #9db8e8; }
+.chip b { color: #ffffff; font-size: 15px; margin-left: 4px; }
+#chip-fuel b { color: #ffd76a; }
+#chip-cargo b { color: #b6ff7e; }
+#chip-credits b { color: #7ee0ff; }
+#chip-chart b { color: #ff9ad5; }
+#log { position: absolute; left: 10px; bottom: 44px; width: 340px; max-height: 240px;
+  background: rgba(8, 16, 38, 0.82); border: 1px solid #2c4a7a; border-radius: 8px;
+  padding: 8px 10px; overflow: hidden; }
+#log-title { font-size: 12px; letter-spacing: 2px; color: #7ee0ff; margin-bottom: 4px; }
+#log-list { list-style: none; font-size: 13px; line-height: 1.5; }
+#log-list li { color: #cfe0ff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#log-list li:first-child { color: #ffd76a; }
+#legend { position: absolute; left: 10px; bottom: 10px; right: 10px; display: flex; gap: 16px;
+  align-items: center; font-size: 13px; color: #9db8e8;
+  background: rgba(8, 16, 38, 0.82); border: 1px solid #2c4a7a; border-radius: 8px; padding: 6px 10px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+.keys { margin-left: auto; color: #cfe0ff; }
+#banner { position: absolute; top: 38%; left: 50%; transform: translate(-50%, -50%);
+  text-align: center; font-size: 30px; letter-spacing: 3px; color: #ffffff;
+  text-shadow: 0 0 18px #3a7bff; display: none; pointer-events: none; }
+#banner small { display: block; font-size: 16px; letter-spacing: 1px; color: #cfe0ff; margin-top: 8px; }

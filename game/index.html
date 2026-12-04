@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Cartographer — A Survey Voyage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div class="chip" id="chip-fuel">FUEL <b id="hud-fuel">100</b></div>
+    <div class="chip" id="chip-cargo">CARGO <b id="hud-cargo">0/40</b></div>
+    <div class="chip" id="chip-credits">CREDITS <b id="hud-credits">0</b></div>
+    <div class="chip" id="chip-chart">ATLAS <b id="hud-chart">0%</b></div>
+    <div class="chip" id="chip-coord">POS <b id="hud-coord">0, 0</b></div>
+    <div class="chip" id="chip-obj">OBJ <b id="hud-obj">Chart all 7 systems</b></div>
+  </div>
+  <div id="log">
+    <div id="log-title">DISCOVERY LOG</div>
+    <ul id="log-list"></ul>
+  </div>
+  <div id="legend">
+    <span><i class="dot" style="background:#ffd76a"></i> Planet</span>
+    <span><i class="dot" style="background:#7ee0ff"></i> Anomaly</span>
+    <span><i class="dot" style="background:#b6ff7e"></i> Station</span>
+    <span><i class="dot" style="background:#ff9a7e"></i> Hazard</span>
+    <span class="keys">WASD thrust &middot; Click set course &middot; E scan &middot; R restart &middot; M mute</span>
+  </div>
+  <div id="banner"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
